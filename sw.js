@@ -1,5 +1,5 @@
 /* RDS Circuit - Service Worker */
-var CACHE = 'circuit-v45';
+var CACHE = 'circuit-v46';
 var ASSETS = [
   './',
   './index.html',
